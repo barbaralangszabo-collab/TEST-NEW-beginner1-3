@@ -1,0 +1,163 @@
+<div id="u3t1" class="question">
+                <p>41. Birtokos eset: "James is Oscar**'s** father." A birtokos: ___</p>
+                <input type="text" id="u3q1" data-answer="Oscar" placeholder="Ki a birtokos?">
+                <span class="result" id="u3r1"></span>
+            </div>
+            
+            <div id="u3t2" class="question">
+                <p>42. Birtokos eset: "Lisa and Manga are Mary's granddaughters." A birtokos: ___</p>
+                <input type="text" id="u3q2" data-answer="Mary" placeholder="Ki a birtokos?">
+                <span class="result" id="u3r2"></span>
+            </div>
+
+            <div id="u3t3" class="question">
+                <p>43. Képesség (*can*): "He ___ play table tennis?" (Igen/Nem kérdés)</p>
+                <input type="text" id="u3q3" data-answer="Can" placeholder="Can / Can't">
+                <span class="result" id="u3r3"></span>
+            </div>
+
+            <div id="u3t4" class="question">
+                <p>44. Képesség (*can*): "We ___ English." (A képen a válasz *Yes, we can*)</p>
+                <input type="text" id="u3q4" data-answer="can" placeholder="can / can't">
+                <span class="result" id="u3r4"></span>
+            </div>
+
+            <div id="u3t5" class="question">
+                <p>45. Képesség (*can*): "I ___ swim. No, I can't."</p>
+                <input type="text" id="u3q5" data-answer="can" placeholder="can / can't">
+                <span class="result" id="u3r5"></span>
+            </div>
+            
+            <div id="u3t6" class="question">
+                <p>46. Hónap: "February, March, ___" (Mi a következő?)</p>
+                <input type="text" id="u3q6" data-answer="April" placeholder="Hónap">
+                <span class="result" id="u3r6"></span>
+            </div>
+
+            <div id="u3t7" class="question">
+                <p>47. Hónap: "September, October, ___" (Mi a következő?)</p>
+                <input type="text" id="u3q7" data-answer="November" placeholder="Hónap">
+                <span class="result" id="u3r7"></span>
+            </div>
+
+            <div id="u3t8" class="question">
+                <p>48. Dátum: Melyik hónapban van John születésnapja (3/1)? ___</p>
+                <input type="text" id="u3q8" data-answer="January" placeholder="Hónap">
+                <span class="result" id="u3r8"></span>
+            </div>
+            
+            <div id="u3t9" class="question">
+                <p>49. Dátum: Melyik hónapban van Emily születésnapja (6/10)? ___</p>
+                <input type="text" id="u3q9" data-answer="October" placeholder="Hónap">
+                <span class="result" id="u3r9"></span>
+            </div>
+            
+            <div id="u3t10" class="question">
+                <p>50. Dátum: Melyik hónapban van Patrick születésnapja (19/12)? ___</p>
+                <input type="text" id="u3q10" data-answer="December" placeholder="Hónap">
+                <span class="result" id="u3r10"></span>
+            </div>
+
+            <div id="u3t11" class="question">
+                <p>51. Funkciók: Válasz a "This is for the baby." mondatra: "That's very ___"</p>
+                <input type="text" id="u3q11" data-answer="kind" placeholder="Szó">
+                <span class="result" id="u3r11"></span>
+            </div>
+            
+            <div id="u3t12" class="question">
+                <p>52. Funkciók: Válasz a "Congratulations!" mondatra: "Oh, ___"</p>
+                <input type="text" id="u3q12" data-answer="hello" placeholder="Szó">
+                <span class="result" id="u3r12"></span>
+            </div>
+
+            <div id="u3t13" class="question">
+                <p>53. Funkciók: Válasz a "Happy Anniversary!" mondatra: "Thanks. Wow! Married for twenty ___"</p>
+                <input type="text" id="u3q13" data-answer="years" placeholder="Szó">
+                <span class="result" id="u3r13"></span>
+            </div>
+            
+            <div id="u3t14" class="question">
+                <p>54. Funkciók: Válasz a "Thanks for the lovely card." mondatra: "You're ___"</p>
+                <input type="text" id="u3q14" data-answer="welcome" placeholder="Szó">
+                <span class="result" id="u3r14"></span>
+            </div>
+
+            <div id="u3t15" class="question">
+                <p>55. Birtokos névmás: "My brother is eighteen. ___ name is Tom." (férfi)</p>
+                <input type="text" id="u3q15" data-answer="His" placeholder="His/Her/Our/Their">
+                <span class="result" id="u3r15"></span>
+            </div>
+
+            <div id="u3t16" class="question">
+                <p>56. Birtokos névmás: "They're sisters, and ___ names are Emma and Amy." (ők)</p>
+                <input type="text" id="u3q16" data-answer="Their" placeholder="His/Her/Our/Their">
+                <span class="result" id="u3r16"></span>
+            </div>
+
+            <div id="u3t17" class="question">
+                <p>57. Ellentét: rich / ___</p>
+                <input type="text" id="u3q17" data-answer="poor" placeholder="Ellentét">
+                <span class="result" id="u3r17"></span>
+            </div>
+
+            <div id="u3t18" class="question">
+                <p>58. Kiegészítés: "I ___ don't like tea." (Én nem szeretem a teát.)</p>
+                <input type="text" id="u3q18" data-answer="don't" placeholder="don't / doesn't">
+                <span class="result" id="u3r18"></span>
+            </div>
+            
+            <div id="u3t19" class="question">
+                <p>59. Kiegészítés: "Do they like rice? No, they ___" (Igen/Nem válasz)</p>
+                <input type="text" id="u3q19" data-answer="don't" placeholder="don't / doesn't">
+                <span class="result" id="u3r19"></span>
+            </div>
+
+            <div id="u3t20" class="question">
+                <p>60. Kiegészítés: "I'm OK. Thanks in ___ Dan." (Elköszönés)</p>
+                <input type="text" id="u3q20" data-answer="Dan" placeholder="Szó">
+                <span class="result" id="u3r20"></span>
+            </div>
+
+            <button onclick="checkUnit('u3')">Ellenőrzés (UNIT 3)</button>
+        </div>
+
+        <div class="summary">
+            🎉 Gratulálok! Elkészültél a 60 feladattal! Kérlek, kattints az egyes blokkok végén az ellenőrzés gombra!
+        </div>
+
+    </div>
+
+    <script>
+        // Segédfüggvény a szöveg normalizálásához (kisbetűs, szóközt eltávolít)
+        function normalizeAnswer(answer) {
+            return answer.toLowerCase().trim().replace(/['.,]/g, '');
+        }
+
+        // Fő ellenőrző logika
+        function checkUnit(unitId) {
+            const unit = document.getElementById(unitId);
+            const questions = unit.querySelectorAll('.question');
+            
+            questions.forEach((q, index) => {
+                const inputId = q.querySelector('input').id;
+                const inputElement = document.getElementById(inputId);
+                const resultElement = document.getElementById(inputId.replace('q', 'r'));
+                const correctAnswer = q.querySelector('input').getAttribute('data-answer');
+                
+                const userAnswer = inputElement.value;
+
+                if (normalizeAnswer(userAnswer) === normalizeAnswer(correctAnswer)) {
+                    resultElement.className = 'result correct';
+                    resultElement.textContent = 'Helyes! ✔️';
+                } else if (userAnswer.trim() === '') {
+                    resultElement.className = 'result incorrect';
+                    resultElement.textContent = `Hiányzik. A helyes: ${correctAnswer}`;
+                } else {
+                    resultElement.className = 'result incorrect';
+                    resultElement.textContent = `Helytelen. ❌ A helyes: ${correctAnswer}`;
+                }
+            });
+        }
+    </script>
+</body>
+</html>
